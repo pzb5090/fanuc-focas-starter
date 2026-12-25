@@ -1,0 +1,20 @@
+# .NET build outputs
+bin/
+obj/
+out/
+publish/
+
+# IDE user files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# NEVER commit proprietary FANUC FOCAS binaries, import libraries, or headers.
+# Supply your own licensed FANUC FOCAS2 runtime DLLs locally at runtime.
+*.[Dd][Ll][Ll]
+*.[Ll][Ii][Bb]
+*.[Ee][Xx][Pp]
+*.[Pp][Dd][Bb]
+[Ff][Ww][Ll][Ii][Bb]*.h
+[Ff][Ww][Ll][Ii][Bb]*.H

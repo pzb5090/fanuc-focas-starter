@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>LatestMajor</RollForward>
+    <RootNamespace>AiotFocasStarter</RootNamespace>
+    <AssemblyName>aiot-focas-starter</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Description>Clean-room .NET 8 P/Invoke diagnostic CLI and TCP 8193 preflight tool for FANUC FOCAS2 Ethernet data collection (bring your own licensed FWLIB64.dll / FWLIB32.dll).</Description>
+  </PropertyGroup>
+
+</Project>
